@@ -35,15 +35,15 @@
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            718 Commits
+                            723 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -219,14 +219,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="279.13933369582594" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="279.13933369582594" y="0" width="92.19822894556381" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="371.33756264138975" y="0" width="27.433325784797212" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="398.77088842618696" y="0" width="22.995641616835755" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="421.76653004302267" y="0" width="17.898408735223267" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="439.6649387782459" y="0" width="8.39169565405675" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="448.05663443230264" y="0" width="7.57002849989414" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="455.6266629321968" y="0" width="4.373337067803126" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="279.2895175730775" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="279.2895175730775" y="0" width="92.12166897383685" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="371.4111865469143" y="0" width="27.410545578816244" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="398.82173212573053" y="0" width="22.976546394593818" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="421.79827852032435" y="0" width="17.883546175688252" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="439.6818246960126" y="0" width="8.384727320832093" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="448.0665520168447" y="0" width="7.563742466262557" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="455.63029448310726" y="0" width="4.369705516892738" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -239,7 +239,7 @@
                             </div>
                             <small>
                                 <div>15.4 MB</div>
-                                <div>60.68%</div>
+                                <div>60.72%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -275,7 +275,7 @@
                             </div>
                             <small>
                                 <div>417 kB</div>
-                                <div>1.65%</div>
+                                <div>1.64%</div>
                             </small>
                         </div>
                     </section>
@@ -289,7 +289,7 @@
                             </div>
                             <small>
                                 <div>5.09 MB</div>
-                                <div>20.04%</div>
+                                <div>20.03%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -301,7 +301,7 @@
                             </div>
                             <small>
                                 <div>1.27 MB</div>
-                                <div>5%</div>
+                                <div>4.99%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -333,7 +333,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 1 Dec 2026, 19:02:20 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 2 Dec 2026, 20:13:09 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
